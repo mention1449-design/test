@@ -526,25 +526,7 @@
   </style>
 </head>
 <body>
-  <!-- CDN으로 Supabase 불러오기 -->
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script>
-  // Supabase 초기화
-  const supabase = supabase.createClient(
-    'https://zynccvcfxzavsahcvnbx.supabase.co',     'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp5bmNjdmNmeHphdnNhaGN2bmJ4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQzNTEzNTcsImV4cCI6MjA4OTkyNzM1N30.ZWnImZqmosTHkg-__MROQnf3aL87MZZrU7rngmII07g'                         );
-
-  // 댓글 조회
-  const { data } = await supabase
-    .from('comments')
-    .select('*')
-    .order('created_at', { ascending: false });
-
-  // 댓글 작성
-  await supabase
-    .from('comments')
-    .insert({ nickname: '홍길동', content: '안녕하세요!' });
-</script>
   <header>
     <div class="container nav">
       <a href="#top" class="brand">
