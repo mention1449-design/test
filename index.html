@@ -526,22 +526,6 @@
   </style>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a href="#top" class="brand">
-        <span class="brand-mark"></span>
-        <span>AI Toolbox Hub</span>
-      </a>
-      <nav class="nav-links">
-        <a href="#categories">카테고리</a>
-        <a href="#tools">추천 툴</a>
-        <a href="#features">왜 이 사이트인가</a>
-        <a href="#reviews">후기</a>
-      </nav>
-      <a class="nav-cta" href="#cta">무료로 시작하기</a>
-    </div>
-  </header>
-
   <!-- CDN으로 Supabase 불러오기 -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
@@ -561,7 +545,23 @@
     .from('comments')
     .insert({ nickname: '홍길동', content: '안녕하세요!' });
 </script>
-  
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <span class="brand-mark"></span>
+        <span>AI Toolbox Hub</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#categories">카테고리</a>
+        <a href="#tools">추천 툴</a>
+        <a href="#features">왜 이 사이트인가</a>
+        <a href="#reviews">후기</a>
+      </nav>
+      <a class="nav-cta" href="#cta">무료로 시작하기</a>
+    </div>
+  </header>
+
+ 
   <main id="top">
     <section class="hero">
       <div class="container hero-grid">
